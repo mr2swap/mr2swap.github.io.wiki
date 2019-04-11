@@ -1,0 +1,7 @@
+Welcome to the mr2swap.com website wiki!
+
+I'm an avid MR2 enthusiast. Born in the year of 1991, I'm a millennial with a love of nearly everything Toyota. Styling, power, handling, reliability packed into an affordable package many dreamed of owning. Starting with the 2nd generation MR2 in 1991 of which I have owned three of, and now I own a 2001 MR2 Spyder, though some look at the w30 chassis in disdain compared to the 80s and 90s MR2's. I took a few programming courses throughout my highschool and college degrees, but never felt the need or burning urge to create my own webpage. I didn't grow up with a proper computer. I was already a man before I had high speed internet. 
+
+Every single MR2 I have owned myself I have had some form of engine conversion or swap, done by myself or with help from others. Obtaining the small bits of information from all over the forums and applying them effectively and accurately is a bit of a hassle. Many fall victim to the jackstand club for eternity until the car is sold, stuck on sourcing, purchasing, fabricating just one part or a series of steps that are simply too involved to finish the vehicle. 
+
+Fret no more as all of the info you could ever want in one place is exactly here!
